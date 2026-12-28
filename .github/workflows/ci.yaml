@@ -61,5 +61,5 @@ jobs:
           context: ${{ matrix.context }}
           file: ${{ matrix.dockerfile }}
           push: true
-          tags: ghcr.io/kaanmyumyun/${{ matrix.image }}:${{ github.ref_name }}
+          tags: ghcr.io/kaanmyumyun/${{ matrix.name }}:${{ github.ref_name }}
 

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin
+Disallow: /receptiondashboard
+Disallow: /login
+
+Sitemap: https://urlshortener-az5.pages.dev/sitemap.xml
